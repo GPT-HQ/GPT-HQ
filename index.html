@@ -426,35 +426,6 @@
   }
 </style>
 
-<script>
-  async function loadTopOffers() {
-    const container = document.getElementById("top-offers-widget");
-
-    try {
-      const res = await fetch("https://cashinstyle.com/api/v1/promoters/top-offers?window=monthly");
-      const data = await res.json();
-
-      data.forEach(offer => {
-        const card = document.createElement("div");
-        card.className = "offer-card";
-
-        card.innerHTML = `
-          <div class="offer-title">${offer.name}</div>
-          <div class="offer-payout">Payout: ${offer.payout || "N/A"}</div>
-          <div class="offer-desc">${offer.description || "Ei kuvausta saatavilla."}</div>
-        `;
-
-        container.appendChild(card);
-      });
-
-    } catch (err) {
-      container.innerHTML = "<p>Tarjousten lataaminen epäonnistui.</p>";
-    }
-  }
-
-  loadTopOffers();
-</script>
-
 
 <!-- FOOTER -->
 <footer>
