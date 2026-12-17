@@ -147,7 +147,13 @@
     "freecash.com": "freecash",
     "sparkvey.com": "sparkvey",
     "gain.gg": "gain-gg",
-    "splitdrop.com": "splitdrop"
+    "splitdrop.com": "splitdrop",
+    "bitrewards.gg": "bitrewards",
+    "chequity.io": "chequity",
+    "earnopolis.com": "earnopolis",
+    "rewardflow.me": "rewardflow",
+    "rbxfast.com": "rbxfast",
+    "earnably.com": "earnably"
   };
   function countOutboundClick(event) {
     var link = event.target.closest ? event.target.closest('a[rel~="sponsored"]') : null;
