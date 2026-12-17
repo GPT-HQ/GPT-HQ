@@ -1740,3 +1740,54 @@ footer,
     transform: none;
   }
 }
+
+/* GPT Site Finder tool */
+.finder-form {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  align-items: end;
+  margin-bottom: 18px;
+}
+
+.finder-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.finder-field select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-3);
+  color: var(--text);
+  font: inherit;
+}
+
+.finder-field select:focus-visible,
+.finder-reset button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.finder-count {
+  color: var(--text-muted);
+  margin: 0 0 18px;
+}
+
+.finder-card[hidden] {
+  display: none;
+}
+
+.finder-note {
+  color: var(--text-muted);
+}
+
+@media (max-width: 760px) {
+  .finder-form {
+    grid-template-columns: 1fr;
+  }
+}
