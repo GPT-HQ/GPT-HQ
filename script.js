@@ -134,4 +134,41 @@
       el.classList.add("revealed");
     });
   }
+
+  // --- Outbound referral click counting (aggregate, no cookies) ---
+  // Counter.dev has no custom events, so a click is counted as a
+  // pseudo-pageview: /out/<platform><source-page-path>. These show up
+  // in the Counter.dev dashboard page list, e.g.
+  // /out/freecash/reviews/freecash/ = Freecash CTA clicked on its review.
+  var platformByHost = {
+    "cashinstyle.com": "cashinstyle",
+    "earnlab.com": "earnlab",
+    "gemsloot.com": "gemsloot",
+    "freecash.com": "freecash",
+    "sparkvey.com": "sparkvey",
+    "gain.gg": "gain-gg",
+    "splitdrop.com": "splitdrop"
+  };
+  function countOutboundClick(event) {
+    var link = event.target.closest ? event.target.closest('a[rel~="sponsored"]') : null;
+    if (!link || !navigator.sendBeacon) return;
+    var platform;
+    try {
+      platform = platformByHost[new URL(link.href).hostname.replace(/^www\./, "")];
+    } catch (e) {
+      return;
+    }
+    if (!platform) return;
+    navigator.sendBeacon(
+      "https://t.counter.dev/trackpage",
+      new URLSearchParams({
+        id: "80669e69-a00f-4d47-b67e-f3dfccd90e70",
+        page: "/out/" + platform + window.location.pathname
+      })
+    );
+  }
+  document.addEventListener("click", countOutboundClick);
+  document.addEventListener("auxclick", function (event) {
+    if (event.button === 1) countOutboundClick(event);
+  });
 })();
