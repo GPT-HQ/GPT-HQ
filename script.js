@@ -68,7 +68,9 @@
       linkPath += "/";
     }
     var isHashLink = href.indexOf("#") !== -1;
-    if (linkPath === currentPath && !isHashLink) {
+    // Exact match, or a section link (e.g. /reviews/) matching its subpages
+    var isSection = linkPath !== "/" && currentPath.indexOf(linkPath) === 0;
+    if ((linkPath === currentPath || isSection) && !isHashLink) {
       link.classList.add("active");
       link.setAttribute("aria-current", "page");
     }
