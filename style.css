@@ -1791,3 +1791,19 @@ footer,
     grid-template-columns: 1fr;
   }
 }
+
+/* Skip link (accessibility) */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 200;
+  background: var(--accent);
+  color: var(--accent-ink);
+  padding: 10px 18px;
+  border-radius: 0 0 12px 0;
+  font-weight: 700;
+}
+.skip-link:focus-visible {
+  left: 0;
+}

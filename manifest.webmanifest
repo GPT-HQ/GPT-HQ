@@ -1,0 +1,13 @@
+{
+  "name": "GPT-HQ – Best GPT Earning Sites",
+  "short_name": "GPT-HQ",
+  "description": "Compare GPT earning sites by cashout minimum, payout speed and payout methods.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f1a",
+  "theme_color": "#0a0f1a",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/gpthq.webp", "sizes": "1024x1024", "type": "image/webp" }
+  ]
+}
