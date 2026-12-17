@@ -3,14 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GPT‑HQ – FAQ</title>
+    <title>GPT Sites FAQ – Payouts, Safety &amp; Tracking | GPT-HQ</title>
 
     <!-- SEO META TAGS -->
-    <meta name="description" content="Answers to the most common questions about GPT earning sites, surveys, payouts, tracking and account safety.">
+    <meta name="description" content="Answers to the most common questions about GPT earning sites: are they legit and safe, how payouts and offerwalls work, why surveys disqualify you and why offers fail to track.">
     <link rel="canonical" href="https://gpt-hq.org/faq/">
+    <meta name="theme-color" content="#0a0f1a">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.PNG">
 
     <!-- OpenGraph -->
-    <meta property="og:title" content="GPT‑HQ – FAQ">
+    <meta property="og:title" content="GPT Sites FAQ – Payouts, Safety &amp; Tracking | GPT-HQ">
     <meta property="og:description" content="Your most common GPT questions answered clearly and simply.">
     <meta property="og:image" content="https://gpt-hq.org/og-image.PNG">
     <meta property="og:url" content="https://gpt-hq.org/faq/">
@@ -19,11 +24,11 @@
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="GPT‑HQ – FAQ">
+    <meta name="twitter:title" content="GPT Sites FAQ – Payouts, Safety &amp; Tracking | GPT-HQ">
     <meta name="twitter:description" content="Learn everything about GPT sites, surveys, tracking and payouts.">
     <meta name="twitter:image" content="https://gpt-hq.org/og-image.PNG">
 
-    <link rel="stylesheet" href="/style.css?v=9999">
+    <link rel="stylesheet" href="/style.css?v=20261217">
 
     <!-- BreadcrumbList schema -->
     <script type="application/ld+json">
@@ -47,7 +52,7 @@
     }
     </script>
 
-    <!-- FAQPage schema -->
+    <!-- FAQPage schema (questions and answers match the visible FAQ below) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -55,26 +60,66 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Are GPT sites safe?",
+          "name": "What are GPT earning sites?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most GPT sites are safe if you use trusted platforms. GPT-HQ lists only verified and legitimate sites."
+            "text": "They are platforms where you earn money by completing surveys, apps, games, and other online tasks."
           }
         },
         {
           "@type": "Question",
-          "name": "How do mobile game offers work?",
+          "name": "Are these sites legit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You install a game, reach a milestone and receive a reward. Tracking must be set up correctly for the reward to register."
+            "text": "Yes — the platforms listed on GPT‑HQ are trusted, widely used, and verified by the community."
           }
         },
         {
           "@type": "Question",
-          "name": "How fast do payouts arrive?",
+          "name": "Can I use a VPN on GPT sites?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most GPT platforms listed on GPT-HQ pay within 24–48 hours, depending on the withdrawal method."
+            "text": "No. Using a VPN is against the rules on most platforms and can lead to bans or reversed earnings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much can I realistically earn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Earnings vary by country and time spent. Some users earn a few dollars per day, while others earn more by completing high‑value offers and surveys."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do surveys disqualify me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Surveys look for specific demographics or consistent answer patterns. Disqualifications are normal and happen to everyone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do some offers not track?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tracking issues usually happen when cookies are blocked, VPN is used, or the offer was started before clicking through the GPT site. Always follow instructions exactly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can I withdraw?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most sites offer instant or same‑day withdrawals, depending on the payment method."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which payment methods do GPT sites support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most platforms support PayPal, bank transfer, crypto, and gift cards. Availability depends on your country."
           }
         }
       ]
@@ -85,29 +130,37 @@
 
 <body>
 
-<!-- MOBILE NAV + SIDE MENU -->
+<!-- NAVIGATION -->
 <div class="mobile-nav">
     <div class="nav-header">
         <span class="nav-title">
-            <a href="/" style="text-decoration: none; color: inherit;">GPT‑HQ</a>
+            <a href="/">GPT<span class="nav-title-accent">-HQ</span></a>
         </span>
 
-        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
-            <span></span><span></span><span></span>
-        </div>
-    </div>
+        <nav class="desktop-nav" aria-label="Primary">
+            <a href="/#sites">Sites</a>
+            <a href="/trackingsetup/">Tracking Setup</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/contact/">Contact</a>
+        </nav>
 
-    <div id="sideMenu" class="side-menu">
+        <button class="hamburger" id="hamburger" type="button"
+                aria-label="Open menu" aria-expanded="false" aria-controls="sideMenu">
+            <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </button>
+    </div>
+</div>
+
+<nav id="sideMenu" class="side-menu" aria-label="Mobile">
     <a href="/#sites">Sites</a>
     <a href="/trackingsetup/">Tracking Setup</a>
-    <a href="/faq/" class="active">FAQ</a>
+    <a href="/faq/">FAQ</a>
     <a href="/contact/">Contact</a>
-</div>
-</div>
+</nav>
 
 
 <!-- PAGE HEADER -->
-<header>
+<header class="page-header">
     <h1>Frequently Asked Questions</h1>
     <p>Your most common GPT questions, answered clearly.</p>
 </header>
@@ -189,26 +242,20 @@
 </div>
 
 <!-- FOOTER -->
-<footer>
-    © <span id="year"></span> GPT‑HQ — All rights reserved.
-    <br>
-    <a href="/terms/" style="color: var(--text-muted); text-decoration: none;">Terms & Privacy</a>
+<footer class="site-footer">
+    <div class="footer-brand">GPT<span class="nav-title-accent">-HQ</span></div>
+    <ul class="footer-links">
+        <li><a href="/#sites">Sites</a></li>
+        <li><a href="/trackingsetup/">Tracking Setup</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/terms/">Terms &amp; Privacy</a></li>
+    </ul>
+    <p class="footer-note">GPT-HQ lists third-party get-paid-to platforms and may earn a referral bonus when you sign up through links on this site, at no extra cost to you.</p>
+    <div>© <span id="year"></span> GPT‑HQ — All rights reserved.</div>
 </footer>
 
-<script src="/script.js"></script>
-
-<!-- ACCORDION SCRIPT -->
-<script>
-document.querySelectorAll(".guide-block").forEach((block) => {
-    block.addEventListener("toggle", function () {
-        if (this.open) {
-            document.querySelectorAll(".guide-block").forEach((other) => {
-                if (other !== this) other.open = false;
-            });
-        }
-    });
-});
-</script>
+<script src="/script.js?v=20261217" defer></script>
 
 </body>
 </html>

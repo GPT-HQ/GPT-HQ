@@ -3,14 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GPT‑HQ – Contact</title>
+    <title>Contact GPT-HQ – Questions, Feedback &amp; Partnerships</title>
 
     <!-- SEO META TAGS -->
-    <meta name="description" content="Contact GPT‑HQ for support, questions, feedback or partnership inquiries.">
+    <meta name="description" content="Contact GPT‑HQ for support, questions, feedback or partnership inquiries about GPT earning sites.">
     <link rel="canonical" href="https://gpt-hq.org/contact/">
+    <meta name="theme-color" content="#0a0f1a">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.PNG">
 
     <!-- OpenGraph -->
-    <meta property="og:title" content="GPT‑HQ – Contact">
+    <meta property="og:title" content="Contact GPT-HQ – Questions, Feedback &amp; Partnerships">
     <meta property="og:description" content="Get in touch with GPT‑HQ for support or questions.">
     <meta property="og:image" content="https://gpt-hq.org/og-image.PNG">
     <meta property="og:url" content="https://gpt-hq.org/contact/">
@@ -19,12 +24,12 @@
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="GPT‑HQ – Contact">
+    <meta name="twitter:title" content="Contact GPT-HQ – Questions, Feedback &amp; Partnerships">
     <meta name="twitter:description" content="Reach out to GPT‑HQ for help or feedback.">
     <meta name="twitter:image" content="https://gpt-hq.org/og-image.PNG">
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="/style.css?v=9999">
+    <link rel="stylesheet" href="/style.css?v=20261217">
 
     <!-- BreadcrumbList schema -->
     <script type="application/ld+json">
@@ -65,40 +70,41 @@
     }
     </script>
 
-    <!-- Mobile input fix -->
-    <style>
-        .contact-form input,
-        .contact-form textarea {
-            box-sizing: border-box;
-            max-width: 100%;
-        }
-    </style>
 </head>
 
 <body>
 
 
-<!-- MOBILE NAV -->
+<!-- NAVIGATION -->
 <div class="mobile-nav">
     <div class="nav-header">
         <span class="nav-title">
-            <a href="/" style="text-decoration: none; color: inherit;">GPT-HQ</a>
+            <a href="/">GPT<span class="nav-title-accent">-HQ</span></a>
         </span>
-        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
-            <span></span><span></span><span></span>
-        </div>
-    </div>
 
-    <div id="sideMenu" class="side-menu">
-        <a href="/#sites">Sites</a>
-        <a href="/trackingsetup/">Tracking Setup</a>
-        <a href="/faq/">FAQ</a>
-        <a href="/contact/" class="active">Contact</a>
+        <nav class="desktop-nav" aria-label="Primary">
+            <a href="/#sites">Sites</a>
+            <a href="/trackingsetup/">Tracking Setup</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/contact/">Contact</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger" type="button"
+                aria-label="Open menu" aria-expanded="false" aria-controls="sideMenu">
+            <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </button>
     </div>
 </div>
 
-<!-- HEADER -->
-<header>
+<nav id="sideMenu" class="side-menu" aria-label="Mobile">
+    <a href="/#sites">Sites</a>
+    <a href="/trackingsetup/">Tracking Setup</a>
+    <a href="/faq/">FAQ</a>
+    <a href="/contact/">Contact</a>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
     <h1>Contact Us</h1>
     <p>We're here to help you with anything GPT‑related</p>
 </header>
@@ -108,14 +114,14 @@
     <div class="contact-form">
         <form action="mailto:gpthq.help@gmail.com" method="post" enctype="text/plain">
 
-            <label>Your Name</label>
-            <input type="text" name="Name" required>
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" name="Name" autocomplete="name" required>
 
-            <label>Your Email</label>
-            <input type="email" name="Email" required>
+            <label for="contact-email">Your Email</label>
+            <input type="email" id="contact-email" name="Email" autocomplete="email" required>
 
-            <label>Your Message</label>
-            <textarea name="Message" rows="5" required></textarea>
+            <label for="contact-message">Your Message</label>
+            <textarea id="contact-message" name="Message" rows="5" required></textarea>
 
             <button type="submit">Send Message</button>
         </form>
@@ -123,12 +129,19 @@
 </div>
 
 <!-- FOOTER -->
-<footer>
-    © <span id="year"></span> GPT‑HQ — All rights reserved.
-    <br>
-    <a href="/terms/" style="color: var(--text-muted); text-decoration: none;">Terms & Privacy</a>
+<footer class="site-footer">
+    <div class="footer-brand">GPT<span class="nav-title-accent">-HQ</span></div>
+    <ul class="footer-links">
+        <li><a href="/#sites">Sites</a></li>
+        <li><a href="/trackingsetup/">Tracking Setup</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/terms/">Terms &amp; Privacy</a></li>
+    </ul>
+    <p class="footer-note">GPT-HQ lists third-party get-paid-to platforms and may earn a referral bonus when you sign up through links on this site, at no extra cost to you.</p>
+    <div>© <span id="year"></span> GPT‑HQ — All rights reserved.</div>
 </footer>
 
-<script src="/script.js"></script>
+<script src="/script.js?v=20261217" defer></script>
 </body>
 </html>
