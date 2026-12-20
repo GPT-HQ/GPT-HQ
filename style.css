@@ -1041,6 +1041,7 @@ details.guide-block > ul {
   padding: 4px 24px 22px;
 }
 
+.accordion-content h2,
 .accordion-content h3 {
   margin: 20px 0 8px;
   color: var(--accent);
@@ -1048,6 +1049,7 @@ details.guide-block > ul {
   font-weight: 750;
 }
 
+.accordion-content h2:first-child,
 .accordion-content h3:first-child {
   margin-top: 6px;
 }
@@ -1201,18 +1203,6 @@ footer,
   z-index: 900;
 }
 
-/* ---------- Scroll reveal ---------- */
-
-.js-reveal .reveal {
-  opacity: 0;
-  transform: translateY(22px);
-  transition: opacity 0.55s ease, transform 0.55s ease;
-}
-
-.js-reveal .reveal.revealed {
-  opacity: 1;
-  transform: none;
-}
 
 /* ---------- Responsive tweaks ---------- */
 
@@ -1294,11 +1284,6 @@ footer,
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-  }
-
-  .js-reveal .reveal {
-    opacity: 1;
-    transform: none;
   }
 
   .platform:hover,

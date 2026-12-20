@@ -110,30 +110,6 @@
     });
   });
 
-  // --- Scroll reveal (respects prefers-reduced-motion) ---
-  var revealEls = document.querySelectorAll(".reveal");
-  var prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!prefersReduced && "IntersectionObserver" in window && revealEls.length) {
-    document.documentElement.classList.add("js-reveal");
-    var observer = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("revealed");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
-    );
-    revealEls.forEach(function (el) {
-      observer.observe(el);
-    });
-  } else {
-    revealEls.forEach(function (el) {
-      el.classList.add("revealed");
-    });
-  }
 
   // --- Outbound referral click counting (aggregate, no cookies) ---
   // Counter.dev has no custom events, so a click is counted as a
