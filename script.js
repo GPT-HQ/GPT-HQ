@@ -153,7 +153,8 @@
     "earnopolis.com": "earnopolis",
     "rewardflow.me": "rewardflow",
     "rbxfast.com": "rbxfast",
-    "earnably.com": "earnably"
+    "earnably.com": "earnably",
+    "rewardjoy.com": "rewardjoy"
   };
   function countOutboundClick(event) {
     var link = event.target.closest ? event.target.closest('a[rel~="sponsored"]') : null;
