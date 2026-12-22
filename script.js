@@ -130,7 +130,12 @@
     "rewardflow.me": "rewardflow",
     "rbxfast.com": "rbxfast",
     "earnably.com": "earnably",
-    "rewardjoy.com": "rewardjoy"
+    "rewardjoy.com": "rewardjoy",
+    "cash4quests.com": "cash4quests",
+    "cashearn.gg": "cashearn",
+    "grindbux.com": "grindbux",
+    "earnquid.com": "earnquid",
+    "earnlynx.com": "earnlynx"
   };
   function countOutboundClick(event) {
     var link = event.target.closest ? event.target.closest('a[rel~="sponsored"]') : null;

@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gpt-hq.org/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://gpt-hq.org/reviews/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://gpt-hq.org/reviews/cashinstyle/</loc>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://gpt-hq.org/compare/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://gpt-hq.org/compare/cashinstyle-vs-earnlab/</loc>
@@ -138,11 +138,11 @@
   </url>
   <url>
     <loc>https://gpt-hq.org/guides/best-gpt-sites-low-cashout/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://gpt-hq.org/guides/gpt-sites-that-pay-in-crypto/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://gpt-hq.org/guides/how-gpt-sites-work/</loc>
@@ -150,7 +150,7 @@
   </url>
   <url>
     <loc>https://gpt-hq.org/guides/gpt-offerwalls/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://gpt-hq.org/tools/</loc>
@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://gpt-hq.org/tools/gpt-site-finder/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://gpt-hq.org/is-cashinstyle-legit/</loc>
@@ -261,5 +261,85 @@
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/reviews/cash4quests/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/is-cash4quests-legit/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/reviews/cashearn/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/is-cashearn-legit/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/reviews/grindbux/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/is-grindbux-legit/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/reviews/earnquid/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/is-earnquid-legit/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/reviews/earnlynx/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/is-earnlynx-legit/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/compare/cash4quests-vs-cashearn/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/compare/cash4quests-vs-rewardflow/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/compare/cashearn-vs-grindbux/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/compare/cashearn-vs-earnquid/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/compare/grindbux-vs-earnquid/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/compare/grindbux-vs-splitdrop/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/compare/earnquid-vs-earnlynx/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/compare/earnquid-vs-earnably/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/compare/earnlynx-vs-rbxfast/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-hq.org/compare/earnlynx-vs-splitdrop/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
