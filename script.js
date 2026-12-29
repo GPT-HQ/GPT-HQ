@@ -17,7 +17,15 @@
     menu.classList.toggle("active", open);
     hamburger.classList.toggle("active", open);
     hamburger.setAttribute("aria-expanded", open ? "true" : "false");
-    hamburger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    var menuLabels = {
+      en: ["Open menu", "Close menu"],
+      es: ["Abrir menú", "Cerrar menú"],
+      "pt-BR": ["Abrir menu", "Fechar menu"],
+      de: ["Menü öffnen", "Menü schließen"],
+      fr: ["Ouvrir le menu", "Fermer le menu"]
+    };
+    var labels = menuLabels[document.documentElement.lang] || menuLabels.en;
+    hamburger.setAttribute("aria-label", open ? labels[1] : labels[0]);
   }
 
   function isMenuOpen() {
@@ -53,6 +61,13 @@
     });
   }
 
+  // --- Language switcher dropdown ---
+  document.querySelectorAll("details.lang-switch").forEach(function (details) {
+    document.addEventListener("click", function (event) {
+      if (details.open && !details.contains(event.target)) details.open = false;
+    });
+  });
+
   // --- Active navigation link ---
   // Compare the current path with each link's path. Hash links (e.g. /#sites)
   // only count as active on the homepage itself without a subpage.
@@ -61,7 +76,7 @@
     currentPath += "/";
   }
 
-  document.querySelectorAll(".side-menu a, .desktop-nav a").forEach(function (link) {
+  document.querySelectorAll(".side-menu a:not(.lang-link), .desktop-nav a").forEach(function (link) {
     var href = link.getAttribute("href") || "";
     var linkPath = href.split("#")[0] || "/";
     if (linkPath.length > 1 && !linkPath.endsWith("/")) {
